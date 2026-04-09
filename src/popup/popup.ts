@@ -44,7 +44,8 @@ btnLogin.addEventListener('click', async () => {
     console.error('[popup] Login failed', error);
     btnLogin.textContent = 'Connect Gmail';
     btnLogin.disabled = false;
-    statusText.textContent = 'Failed to connect Gmail. Try again.';
+    const msg = error instanceof Error ? error.message : String(error);
+    statusText.textContent = `Failed: ${msg}`;
   }
 });
 
@@ -95,4 +96,8 @@ chrome.runtime.onMessage.addListener((message: ExtensionMessage) => {
 
 // ── Start ───────────────────────────────────────────────────────────────────
 
-init();
+init().catch((error) => {
+  console.error('[popup] init() failed', error);
+  const msg = error instanceof Error ? error.message : String(error);
+  if (statusText) statusText.textContent = `Init error: ${msg}`;
+});

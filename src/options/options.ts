@@ -54,7 +54,7 @@ function escapeHtml(str: string): string {
 }
 
 function collectRules(): SenderRule[] {
-  const rows = rulesList.querySelectorAll('.rule-row');
+  const rows = Array.from(rulesList.querySelectorAll('.rule-row'));
   const rules: SenderRule[] = [];
 
   for (const row of rows) {

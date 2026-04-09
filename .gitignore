@@ -54,6 +54,9 @@ coverage/
 
 # ── Setup artifact ───────────────────────────────────────────────────────────
 SETUP_SUMMARY.md
+
+# ── Extension signing key (do not commit) ────────────────────────────────────
+extension-key.pem
 /.claude
 .env.example
 .mcp.json

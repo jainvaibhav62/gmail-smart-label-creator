@@ -1,4 +1,4 @@
-import { GMAIL_API_BASE, MAX_SNIPPET_LENGTH } from '../common/constants';
+import { GMAIL_API_BASE } from '../common/constants';
 import { getGmailToken, refreshToken } from '../common/auth';
 import {
   GmailMessage,
@@ -83,7 +83,7 @@ export async function getEmailSummary(messageId: string): Promise<EmailSummary> 
 
   const subject = detail.payload.headers.find((h) => h.name === 'Subject')?.value ?? '(no subject)';
   const from = detail.payload.headers.find((h) => h.name === 'From')?.value ?? '(unknown sender)';
-  const snippet = detail.snippet.slice(0, MAX_SNIPPET_LENGTH);
+  const snippet = detail.snippet;
 
   return { id: detail.id, from, subject, snippet };
 }

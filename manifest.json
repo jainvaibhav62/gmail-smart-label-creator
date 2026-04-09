@@ -3,6 +3,7 @@
   "name": "Gmail Smart Label Creator",
   "version": "0.1.0",
   "description": "Automatically label your Gmail emails based on sender rules",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwXFoWl+Rk77HBq+CFutDWI6FU8OlHAkUJCuFZZ211mYC4AqL6WUcDJqtgDEeYKenjgErdM4HBQgkU3Mk14f5j3CZ6eSmlqy/aPzgAsTiSb9SvOXj2Y/LKiaWDX3ojxYYM5akGRxtgXR96nVd6AAUC+M12Fl+1mvbwlPpFINxxCymVegBtH3fEsUZnyGmAQhONn3Ufl0/abQBMKiafu7lpfdMAgvtXd3VAYYd/zJt77jbggWCMWVUHJ23i5QN/yCJd9M2xlhmsLRWvtZj20aSWGSUU0BhhPr5FOX4FJw/2O5HlPmOLnSsC0JwhdkUu4JQF6upXJumW+kehO/qgOWnDwIDAQAB",
   "permissions": [
     "identity",
     "storage",
@@ -24,20 +25,10 @@
     "type": "module"
   },
   "action": {
-    "default_popup": "src/popup/popup.html",
-    "default_icon": {
-      "16": "icons/icon-16.png",
-      "48": "icons/icon-48.png",
-      "128": "icons/icon-128.png"
-    }
+    "default_popup": "src/popup/popup.html"
   },
   "options_ui": {
     "page": "src/options/options.html",
     "open_in_tab": true
-  },
-  "icons": {
-    "16": "icons/icon-16.png",
-    "48": "icons/icon-48.png",
-    "128": "icons/icon-128.png"
   }
 }
