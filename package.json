@@ -1,0 +1,27 @@
+{
+  "name": "gmail-smart-label-creator",
+  "version": "0.1.0",
+  "description": "Chrome extension that automatically labels Gmail emails based on sender rules",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite build --watch --mode development",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src/ --ext .ts,.tsx && tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "zip": "npm run build && cd dist && zip -r ../gmail-smart-label-creator.zip ."
+  },
+  "devDependencies": {
+    "@crxjs/vite-plugin": "^2.0.0-beta.28",
+    "@types/chrome": "^0.0.287",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "eslint": "^9.0.0",
+    "prettier": "^3.4.0",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0",
+    "vitest": "^3.0.0"
+  }
+}

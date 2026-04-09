@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gmail Smart Labels</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Smart Labels</h1>
+
+    <div id="status" class="status">
+      <p id="status-text">Checking status...</p>
+      <p class="rules-info"><span id="rules-count">0 rules</span> &middot; <a id="btn-options" href="#">Settings</a></p>
+    </div>
+
+    <div class="actions">
+      <button id="btn-bulk-label" class="btn btn-primary">
+        Label All Emails
+      </button>
+      <button id="btn-login" class="btn btn-secondary">
+        Connect Gmail
+      </button>
+    </div>
+
+    <div id="progress" class="progress hidden">
+      <div class="progress-bar">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+      <p id="progress-text">0 / 0 emails processed</p>
+    </div>
+  </div>
+
+  <script src="popup.ts" type="module"></script>
+</body>
+</html>

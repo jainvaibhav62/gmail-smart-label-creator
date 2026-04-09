@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gmail Smart Labels — Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Gmail Smart Labels — Settings</h1>
+
+    <form id="settings-form">
+      <section>
+        <h2>Sender Rules</h2>
+        <p class="section-help">Map sender addresses or domains to labels. Use full addresses like <code>noreply@github.com</code> or domains like <code>@linkedin.com</code>.</p>
+
+        <div id="rules-list" class="rules-list">
+          <!-- Populated by JS -->
+        </div>
+
+        <button type="button" id="btn-add-rule" class="btn btn-add">+ Add Rule</button>
+      </section>
+
+      <section>
+        <h2>General Settings</h2>
+        <div class="field">
+          <label for="label-prefix">Label Prefix</label>
+          <input type="text" id="label-prefix" placeholder="Smart/">
+          <p class="help">Labels will be created as "Smart/Github", "Smart/LinkedIn", etc.</p>
+        </div>
+
+        <div class="field">
+          <label for="poll-interval">Check Interval (minutes)</label>
+          <input type="number" id="poll-interval" min="1" max="60" value="5">
+          <p class="help">How often to check for new emails to label.</p>
+        </div>
+      </section>
+
+      <div class="actions">
+        <button type="submit" class="btn btn-primary">Save Settings</button>
+        <span id="save-status" class="save-status"></span>
+      </div>
+    </form>
+  </div>
+
+  <script src="options.ts" type="module"></script>
+</body>
+</html>
